@@ -24,6 +24,8 @@
 
 </div>
 
+**💜 Support public product-analysis resources:** [Sponsor my work on GitHub](https://github.com/sponsors/JamieChristian22). Optional support helps maintain reproducible analyses, testing, documentation, and educational examples across product and business disciplines. The public portfolio remains accessible without sponsorship.
+
 ---
 
 ## Reproducible product analytics checks
